@@ -1,21 +1,6 @@
-# 💸 App de Organização de Finanças Pessoais com Vibe Coding
+# 💸 App de Criação de Idioma com Vibe Coding
 
-Aprenda a **criar soluções com IA** de forma criativa, guiando ferramentas como o **Copilot** e o **Lovable** com uma comunicação simples e natural. O foco é desenvolver o conceito de um **App de Organização de Finanças Pessoais**, mas, acima de tudo, aprender o **jeito Vibe de programar com IA**.
-
-## ✨ O que é Vibe Coding
-
-**Vibe Coding** é uma forma leve e criativa de desenvolver com IA, baseada em **conversas naturais e bem estruturadas**. Você não precisa escrever código linha por linha. Em vez disso, aprende a **guiar a IA** descrevendo suas ideias de forma clara, com **intenção e contexto**. Em outras palavras:
-
-> Você mostra a vibe da sua ideia e a IA transforma em solução (ou em um caminho para ela).
-
-## 🎯 Desafio
-
-Problema: Muitas pessoas não conseguem manter um controle financeiro porque os aplicativos exigem muita entrada de dados manual, e a criação de orçamentos é vista como algo tedioso. 
-
-Precisamos de uma solução que permita **controlar as finanças por meio de uma conversa simples**, com **agentes de IA** capazes de criar **planos de economia personalizados e automatizados**. Você deve utilizar as ideias de **Vibe Coding** e **MVP (Produto Mínimo Viável)** para desenvolver o **conceito de um aplicativo** que resolva o problema citado.
-
-> [!IMPORTANT]
-> Você **não precisa construir o código**! O foco está em **usar a IA como sua parceira criativa**, transformando boas ideias e prompts em conceitos funcionais que simulam um produto real.
+Então, uma solução que permita **criar, desenvolver e aprender a falar esses idiomas**, com **agentes de IA** capazes de criar **um idioma completamente do zero**.
 
 ## 🪄 Etapas do Desafio
 
@@ -26,60 +11,95 @@ Antes de pedir para a IA "criar um app", é importante definir com clareza o que
 Um bom PRD deve descrever o problema, quem será beneficiado, as principais funcionalidades e o que você espera que a IA entregue. Use o modelo abaixo como ponto de partida e adapte conforme o seu estilo:
 
 ```txt
-# Contexto
-Quero criar um aplicativo de Organização de Finanças Pessoais que funcione por meio de conversas com o usuário.  
-A ideia é facilitar o controle financeiro de forma simples e natural, sem formulários manuais ou planilhas complexas.
+# PRD — LinguaCraft (Conlang Learning + Creation)
 
-# Problema
-Muitas pessoas desistem de controlar seus gastos porque os apps atuais exigem muita entrada manual e pouca personalização.  
-Quero resolver isso com uma experiência de conversa e recomendações automáticas de economia.
+## 1) Visão
+**LinguaCraft** é um app (PWA + iOS/Android) para **aprender** e **criar** idiomas construídos (conlangs).  
+Usuários podem estudar idiomas da comunidade e também criar/publicar os próprios, com suporte de **IA** para facilitar estudo e criação.
 
-# Público-Alvo
-Pessoas que querem começar a organizar suas finanças de forma prática e sem complicação, principalmente iniciantes.
+---
 
-# Funcionalidades-Chave
-1. Registrar gastos via chat em linguagem natural.  
-2. Classificar automaticamente as transações.  
-3. Definir e acompanhar metas financeiras.  
-4. Receber dicas de economia do “Agente Financeiro”.  
-5. Visualizar relatórios simples e personalizados.
+## 2) Problema
+- Conlangs geralmente ficam espalhados em notas/planilhas sem padrão.
+- Aprender conlangs é difícil por falta de trilhas, exercícios e revisão.
+- Falta um “hub” que una **criação → publicação → aprendizagem**.
 
-# Entregável da IA
-Gerar um plano de MVP com as principais telas, recursos necessários e um esboço de validação inicial.  
-Usar tom educativo e linguagem acessível, em português.
+---
+
+## 3) Objetivo do Produto
+Entregar uma plataforma simples e moderna onde:
+1) pessoas **aprendem conlangs** com método (lições + flashcards + SRS),
+2) criadores **montam e publicam** seus idiomas em formato estruturado,
+3) uma **IA** ajuda a estudar e criar conteúdo.
+
+---
+
+## 4) Público-alvo
+- **Criadores de idiomas** (worldbuilding, RPG, ficção)
+- **Aprendizes/fãs** de idiomas fictícios
+- **Educadores/conteudistas** (criar línguas simples para projetos)
+
+---
+
+## 5) Escopo (MVP Essencial)
+### Navegação (barra inferior — modelo 2)
+- **Início**
+- **Explorar**
+- **IA**
+- **Estudo**
+- **Criar** (ícone PenTool)
+
+### Início
+- resumo de progresso: streak, palavras aprendidas, revisões do dia.
+
+### Explorar
+- lista de idiomas (grátis/premium futuramente)
+- busca por nome/tags
+- selecionar idioma para estudar.
+
+### Estudo
+- lições básicas (MVP) e estrutura para evoluir
+- flashcards/revisão (SRS simples inicialmente)
+- progresso por idioma.
+
+### Criar
+- rascunho de idioma (nome, fonemas, regras básicas, vocabulário/estatísticas iniciais)
+- exportar em **JSON versionado** (schemaVersion)
+- publicar (na fase backend: enviar para banco e aparecer no Explorar).
+
+### IA (MVP + evolução)
+- **Tutor de estudo**: plano diário, explicações, exercícios
+- **Copiloto de criação**: ajuda com fonologia/gramática/vocabulário/frases
+- (MVP pode ser simulado; fase seguinte conecta API real com limites)
 ```
+### 2. Entregando o Desafio na DIO
 
-Depois de preencher o modelo, use o Copilot Web para revisar e melhorar o seu prompt antes de ir ao Lovable. A ideia é lapidar o texto até que ele fique claro, direto e reflita exatamente a sua intenção.
+- Seu **prompt final** (PRD);
+> Descreva toda minha ideia em um PRD (Product Requirements Documents) e deixa de forma que eu possa copiá-lo para usar depois.
+(Já era um app que eu estava desenvolvendo, mas não tinha essa base para poder montá-lo de verdade)
+- Prints ou pequenos vídeos das interações com a IA;
+<img width="1334" height="843" alt="image" src="https://github.com/user-attachments/assets/718cbd06-26c8-43f0-b5d3-632fa4b4d67f" />
 
-> [!TIP]
-> Pense no PRD/Prompt como “o briefing que a IA precisa para entender sua vibe”. Portanto, quanto mais claro e intencional for o texto, mais próximas do ideal serão as respostas da IA.
+- Um resumo do que o seu **App de Criação de idiomas** faz;
+> O LinguaCraft é um app que permite aprender e criar idiomas construídos.
 
-### 2. Explorando o Lovable na Prática
+> Você pode explorar e estudar idiomas criados por outras pessoas com lições, progresso e revisão (flashcards/SRS).
 
-Com seu PRD pronto e revisado, é hora de colocar a IA em ação. Abra o Lovable, cole seu prompt completo e peça o plano inicial do MVP do seu aplicativo. Como o plano gratuito limita você a 5 interações por dia, seja estratégico:
-- Faça perguntas diretas e construtivas, como “crie o fluxo de telas com base nas funcionalidades listadas” ou “gere uma versão resumida do plano de MVP”;
-- Priorize clareza nas instruções para aproveitar ao máximo cada resposta;
+> Também pode criar seu próprio idioma, organizar regras e vocabulário, exportar/publicar para a comunidade.
 
-Durante essa etapa, você pode orientar a IA para três entregas principais:
-1. Agente Financeiro: defina o comportamento e o tom de voz de um consultor financeiro pessoal, alinhado ao público e objetivo do app.
-2. Fluxo de Telas: peça à IA para gerar o fluxo conceitual de telas com base nas funcionalidades descritas no PRD, simulando a interação por conversa.
-3. Plano de MVP: solicite um resumo das 5 funcionalidades principais, dos recursos necessários e um plano de validação inicial (como medir se o app cumpre seu propósito).
+> Um módulo de IA ajuda tanto no estudo (explicar, gerar exercícios, plano diário) quanto na criação (sugerir gramática, vocabulário e exemplos).
 
-> [!TIP]
-> Se preferir, você pode fazer tudo com o **Copilot**. O importante é exercitar a habilidade de transformar intenções em instruções claras e testar os limites da IA como parceira criativa.
-
-### 3. Entregando o Desafio na DIO
-
-Finalize seu projeto criando um **repositório no GitHub** (pode ser um **fork** deste).  
-No README do seu repositório, inclua:
-
-- Seu **prompt final** (PRD);  
-- Prints ou pequenos vídeos das interações com a IA;  
-- Um resumo do que o seu **App de Finanças Pessoais** faz;  
 - Uma breve **reflexão sobre o processo**:
-  - O que funcionou bem?  
-  - O que não funcionou como o esperado?  
-  - O que aprendeu sobre conversar com IAs?
+> Foi um processo bem difícil na construção e desenvolvimento do app, tinha apenas a ideia e mesmo com a IA eu não sabia como poder fazer acontecer.
+
+- O que funcionou bem?
+> Depois de muito trabalho consegui ao menos ajustar o prompt para deixar todos os campos de fácil acesso e de fácil uso.
+
+- O que não funcionou como o esperado?
+> A IA integrada para o auxílio do estudo e da criação dos idiomas ainda não está funcionando como esperado.
+
+- O que aprendeu sobre conversar com IAs?
+> Aprendi que ainda que você seja específico, precisa ser bem mais, detalhar de forma minuciosa para que ela entenda e faça do jeito que você gostaria.
 
 > [!TIP]
 > Publique seu repositório e compartilhe o link na plataforma da DIO! Sua entrega é a prova de que você domina o raciocínio de Vibe Coding, mesmo sem escrever uma única linha de código.
